@@ -1,4 +1,4 @@
-# DSG needle for VWK501MH VDO clusters
+# DSG needle and sweep for VWK501MH VDO clusters
 
 **This is for VWK501MH clusters (ROM 00A4).** The RPM needle on VW MK4-era VDO
 clusters is heavily damped from the factory, so it lags the engine and drifts up
